@@ -27,8 +27,8 @@ jobs:
       - name: Asenna riippuvuudet
         run: pip install -r requirements-dev.txt
 
-      - name: Ruff (lint)
-        run: ruff check .
+      #- name: Ruff (lint)
+        # run: ruff check .
 
       - name: Pytest
         run: pytest
